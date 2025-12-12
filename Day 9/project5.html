@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazine Layout</title>
+
+    <style>
+      
+
+         .container {
+            display: grid;
+            grid-template-columns: 1fr minmax(250px, 300px);  
+            grid-template-rows: auto auto auto;
+            grid-template-areas:
+                "header header"
+                "main sidebar"
+                "footer footer";
+            grid-column-gap: 20px;  
+            padding: 20px;
+        }
+
+         header {
+            grid-area: header;
+            background: #222;
+            color: white;
+            padding: 25px;
+            font-size: 30px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+         .main {
+            grid-area: main;
+        }
+
+         .featured {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .featured img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .featured h2 {
+            margin-top: 0;
+        }
+
+         .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .article {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .article img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+         .sidebar {
+            grid-area: sidebar;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+        }
+
+         footer {
+            grid-area: footer;
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+
+     <header>
+        Magazine Weekly
+    </header>
+
+      <div class="main">
+
+         <div class="featured">
+            <img src="https://images.pexels.com/photos/1876621/pexels-photo-1876621.jpeg" alt="">
+            <h2>Featured Story: Exploring Nature's Wonders</h2>
+            <p>
+                Discover breathtaking landscapes and hidden gems around the world.
+            </p>
+        </div>
+
+         <div class="article-grid">
+
+            <div class="article">
+                <img src="https://images.pexels.com/photos/2465651/pexels-photo-2465651.jpeg">
+                <h3>Travel Escapes</h3>
+                <p>Top 5 destinations to relax and refresh your mind.</p>
+            </div>
+
+            <div class="article">
+                <img src="https://images.pexels.com/photos/32343014/pexels-photo-32343014.jpeg">
+                <h3>Food Trends</h3>
+                <p>The latest street food trends you must try!</p>
+            </div>
+
+            <div class="article">
+                <img src="https://images.pexels.com/photos/35135880/pexels-photo-35135880.jpeg">
+                <h3>Fitness Routine</h3>
+                <p>Simple morning exercises to boost your energy.</p>
+            </div>
+
+            <div class="article">
+                <img src="https://images.pexels.com/photos/158826/structure-light-led-movement-158826.jpeg">
+                <h3>Technology</h3>
+                <p>Upcoming gadgets that will shape the future.</p>
+            </div>
+
+        </div>
+    </div>
+
+     <div class="sidebar">
+        <h3>Latest Updates</h3>
+        <ul>
+            <li>New travel tips uploaded</li>
+            <li>Top recipes of the week</li>
+            <li>Interview with a wildlife photographer</li>
+        </ul>
+    </div>
+
+     <footer>
+        © 2025 Magazine Weekly
+    </footer>
+
+</div>
+
+</body>
+</html>

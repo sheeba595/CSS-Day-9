@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Feature Grid</title>
+
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 32px;
+        }
+
+        .feature-container {
+            width: 90%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            grid-auto-rows: 200px;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .feature-box .material-icons {
+            font-size: 45px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        .feature-box h3 {
+            margin: 10px 0 5px;
+            font-size: 22px;
+        }
+
+        .feature-box p {
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Product Features</h1>
+
+    <div class="feature-container">
+
+        <div class="feature-box">
+            <span class="material-icons">speed</span>
+            <h3>Fast Performance</h3>
+            <p>Experience lightning-fast speed powered by optimized technology.</p>
+        </div>
+
+        <div class="feature-box">
+            <span class="material-icons">security</span>
+            <h3>Secure</h3>
+            <p>Top-notch security ensures your data stays protected.</p>
+        </div>
+
+        <div class="feature-box">
+            <span class="material-icons">battery_full</span>
+            <h3>Long Battery</h3>
+            <p>Stay powered longer with advanced battery life.</p>
+        </div>
+
+        <div class="feature-box">
+            <span class="material-icons">wifi</span>
+            <h3>High Connectivity</h3>
+            <p>Reliable and fast wireless connectivity anywhere.</p>
+        </div>
+
+        <div class="feature-box">
+            <span class="material-icons">build</span>
+            <h3>Customizable</h3>
+            <p>Personalize settings to suit your preferences.</p>
+        </div>
+
+        <div class="feature-box">
+            <span class="material-icons">support</span>
+            <h3>24/7 Support</h3>
+            <p>Always available to help whenever you need.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

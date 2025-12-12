@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Showcase</title>
+
+    <style>
+     
+
+        .portfolio-container {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 35px;
+        }
+
+         .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+         .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+         .portfolio-item:hover img {
+            transform: scale(1.1);
+        }
+
+         .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .portfolio-item:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="portfolio-container">
+        <h1>My Portfolio</h1>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?1">
+                <div class="overlay">Project 1</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?2">
+                <div class="overlay">Project 2</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?3">
+                <div class="overlay">Project 3</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?4">
+                <div class="overlay">Project 4</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?5">
+                <div class="overlay">Project 5</div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://picsum.photos/400?6">
+                <div class="overlay">Project 6</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.plan {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.plan h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.plan h3 {
+    font-size: 22px;
+    color: #c00000;
+    margin-bottom: 15px;
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.plan ul li {
+    margin-bottom: 10px;
+}
+
+.plan button {
+    background: #c00000;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.plan button:hover {
+    background: #a00000;
+}
+
+</style>
+<body>
+       <h1 class="heading">Our Pricing Plans</h1>
+
+    <div class="pricing-container">
+
+         <div class="plan">
+            <h2>Basic</h2>
+            <h3>$9 / month</h3>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+                <li>1 GB Storage</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+         <div class="plan">
+            <h2>Standard</h2>
+            <h3>$19 / month</h3>
+            <ul>
+                <li>15 Projects</li>
+                <li>Priority Support</li>
+                <li>5 GB Storage</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+         <div class="plan">
+            <h2>Premium</h2>
+            <h3>$29 / month</h3>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+                <li>20 GB Storage</li>
+            </ul>
+            <button>Choose Plan</button>
+        </div>
+
+    </div>
+</body>
+</html>

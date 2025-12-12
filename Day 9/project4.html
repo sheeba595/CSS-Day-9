@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ 
+
+ .dashboard {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;  
+    grid-template-rows: 70px 200px 200px;  
+    gap: 15px;
+    height: 100vh;
+    padding: 20px;
+}
+
+ .sidebar {
+    grid-row: 1 / 7; 
+    background: #1a1a2e;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 15px;
+}
+
+ .header {
+    grid-column: 2 / 4;  
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+ .main {
+    grid-column: 2 / 4;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+ .widget {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.w1 { grid-column: 2; }
+.w2 { grid-column: 3/4; }
+.w3 { grid-column: 4/7; }  
+
+</style>
+<body>
+    <div class="dashboard">
+
+     <nav class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li>Home</li>
+            <li>Reports</li>
+            <li>Analytics</li>
+            <li>Settings</li>
+        </ul>
+    </nav>
+
+     <header class="header">
+        <h1>Welcome, User</h1>
+    </header>
+
+     <main class="main">
+        <h2>Overview</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque possimus reprehenderit praesentium amet quasi maxime dicta, sed error quis nobis necessitatibus assumenda accusantium sit rerum.</p>
+    </main>
+
+     <div class="widget w1">Widget 1</div>
+    <div class="widget w2">Widget 2</div>
+    <div class="widget w3">Widget 3</div>
+
+</div>
+
+</body>
+</html>
